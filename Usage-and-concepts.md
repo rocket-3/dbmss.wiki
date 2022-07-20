@@ -105,18 +105,6 @@ GUI version have feature to edit blocks with those line.
 >   `dbd verify gui`
 >   `dbd verify console`
 
-## verify
-
-Checks `migration.sql` file in current working directory for having some <FIX NEEDED> marks and shows them.
-In console version it returns error code `1` if there are such lines. <br>
-GUI version have feature to edit blocks with those line.
-
-> Usage: `dbd verify <type: gui|console>` <br>
-
-> Example: <br>
->   `dbd verify gui`
->   `dbd verify console`
-
 ## compare
 
 Compares current DBD over DBD, generated of given database as server name and shows the result in GUI.
